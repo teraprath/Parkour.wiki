@@ -1,5 +1,3 @@
-Welcome to the Parkour wiki!
-
 # Install
 
 1. Download the [latest](https://github.com/teraprath/Parkour/releases/latest) release and put the `Parkour.jar` file into your `plugins/`-Folder.
